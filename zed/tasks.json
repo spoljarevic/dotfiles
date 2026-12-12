@@ -1,9 +1,0 @@
-[
-  {
-    "label": "claude",
-    "command": "claude",
-    "cwd": "$ZED_WORKTREE_ROOT",
-    "use_new_terminal": true,
-    "reveal": "always"
-  }
-]

@@ -1,5 +1,5 @@
 # Same checks as .forgejo/workflows/lint.yml, but before the commit exists.
-# Setup:  pacman -S pre-commit shellcheck   then   pre-commit install
+# Setup:  nix-shell -p pre-commit shellcheck   then   pre-commit install
 repos:
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.28.0
