@@ -1,2 +1,6 @@
 # Tool state that ends up here when this folder is used as ~/.config
 .wrangler/
+
+# Claude Code
+CLAUDE.md
+.claude/settings.local.json
